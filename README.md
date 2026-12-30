@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hola, I'm Brian Gutiérrez. Web apps, native game ports and a lot of Linux." width="100%">
+  <img src="assets/banner.svg" alt="Hi, I'm Brian Gutiérrez. Web apps, native game ports and a lot of Linux." width="100%">
 </p>
 
 I like taking things that only run in one place and making them run in another, and building small web apps people can open and use right away.
